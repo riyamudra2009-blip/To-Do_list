@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern To-Do List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <div class="todo-card">
+        <header class="card-header">
+          <div>
+            <p class="eyebrow">Daily Planner</p>
+            <h1>To-Do List</h1>
+          </div>
+          <span class="badge">Stay on track</span>
+        </header>
+
+        <form id="todo-form" class="todo-form">
+          <input
+            id="task-input"
+            type="text"
+            placeholder="What needs to be done?"
+            maxlength="80"
+            autocomplete="off"
+          />
+          <button type="submit" class="add-btn">Add</button>
+        </form>
+
+        <section class="stats" aria-label="Task summary">
+          <div class="stat-box">
+            <strong id="total-count">0</strong>
+            <span>Total Tasks</span>
+          </div>
+          <div class="stat-box">
+            <strong id="completed-count">0</strong>
+            <span>Completed</span>
+          </div>
+        </section>
+
+        <ul id="task-list" class="task-list"></ul>
+
+        <button id="clear-all-btn" type="button" class="clear-all-btn">
+          Clear All
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
